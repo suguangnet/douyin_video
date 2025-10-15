@@ -53,8 +53,8 @@ pip install selenium
 ## 注意事项
 
 1. Selenium版本需要Chrome浏览器和ChromeDriver
-2. ChromeDriver版本必须与Chrome浏览器版本匹配
-Chrome 版本 141.0.7390.108 （64 位） + chromedriver.exe版本 141.0.7390.78
+2. ChromeDriver版本必须与Chrome浏览器版本匹配，本软件使用：
+ chromedriver.exe版本141.0.7390.78 + Chrome 版本141.0.7390.108 （64 位） +
 
 
 
