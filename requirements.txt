@@ -1,0 +1,14 @@
+# 抖音视频去水印下载器依赖包
+requests
+
+# 可选依赖包
+# 如果需要使用GUI版本
+# ttkbootstrap
+
+# 如果需要使用Selenium版本
+# selenium
+
+# 安装命令示例:
+# pip install requests
+# pip install ttkbootstrap
+# pip install selenium
